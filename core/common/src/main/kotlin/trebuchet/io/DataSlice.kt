@@ -96,7 +96,7 @@ fun DataSlice.asText(): CharSequence {
         override val length: Int get() = data.length
 
         override fun get(index: Int): Char {
-            return data[index].toChar()
+            return data[index].toInt().toChar()
         }
 
         override fun subSequence(startIndex: Int, endIndex: Int): CharSequence {
